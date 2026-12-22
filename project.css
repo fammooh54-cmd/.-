@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body{
+       background-size:cover;
+       color: white;
+       font-family: system-ui, -apple-system, sans-serif;
+       text-align: center;
+}
+.h{
+    color: rgb(16, 156, 249);
+}
+
+.bt{
+    display: flex;/*عشان التعديل اللي تحته لتنظيم المساجات*/
+    justify-content: space-between;/*عشان يكون هناك مساحة بين العناصر*/
+    align-items: center;
+    margin: 2rem auto;/*عشان يبعد العناصر عن حدود الموقع*/
+    max-width: 1200px;
+    
+}
+.menu{
+    display: flex;
+    list-style-type: none;/*لازالة الدوائر من االقائمة*/
+    gap: 2rem;/*للتحكم في المسافة بين محتويات القائمة*/
+}
+.menu a{
+    text-decoration: none;/*لازالة الخط اسفل الروابط في القائمة*/
+    color: white;
+}
+.menu a:hover {
+    color: rgb(16, 123, 161);
+}
+
+.kk{
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+   
+}
+.mar{
+    background-color: lightslategray;
+    margin: 15px;
+    width: 100%;
+}
+/*حق احمد*/
+
+.sr{
+    width: 320px;
+    margin: 12vh auto;
+    padding: 28px;
+    background-color: #2866eb;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08)
+}
+.btn{
+    display: block;
+    width: 100%;
+    padding: 13px 20px;
+    margin: 0 auto 12px auto;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+.btn-1{
+    background-color: lightslategray;
+    color: #ffffff;
+}
+.btn-2{
+    background-color: lightslategray;
+    color: #ffffff;
+}
+.btn-3{
+    background-color: lightslategray;
+    color: #ffffff;
+}
+.btn-4{
+    background-color: lightslategray;
+    color: #ffffff;
+}
+.btn-5{
+    background-color: lightslategray;
+    color: #ffffff;
+    margin-top: 0;
+}
+.btn:hover{
+    transform: scale(1.03);
+}
+.btn:focus {
+    outline: 3px solid #93c5fd;
+} 
+.sr button a{
+    color: white;
+    text-decoration: none;
+}
